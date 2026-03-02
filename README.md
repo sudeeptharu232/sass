@@ -53,4 +53,4 @@ updated_at  TIMESTAMP
 1. Clone the repository:
 
 ```bash
-git clone git@github.com:sudeeptharu232/sass.git
+git clone https://github.com/sudeeptharu232/sass.git
